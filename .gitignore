@@ -1,0 +1,12 @@
+# Environnement Python
+.venv/
+venv/
+__pycache__/
+*.pyc
+
+# Secrets
+.env
+
+# Fichiers temporaires
+*.mp3
+.pytest_cache/
