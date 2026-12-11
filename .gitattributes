@@ -1,2 +1,5 @@
 # Auto detect text files and perform LF normalization
 * text=auto
+
+# Notebooks: comptés comme documentation, pas comme langage principal
+*.ipynb linguist-documentation
